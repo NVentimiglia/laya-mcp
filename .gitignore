@@ -14,13 +14,11 @@ skills-lock.json
 
 # BEGIN agent-kit
 /.cursor
-/.claude
 /CLAUDE.md
 /.agents/hooks.json
 /.agents/plugins/
 /.agents/hooks/_*
 # END agent-kit
-/.agents
+/.agents/settings.local.json
 .ai-memory.toml
-AGENTS.md
 AXIOMS.md
